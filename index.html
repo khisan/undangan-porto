@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Undangan Pernikahan Budi &amp; Ani — 25 Desember 2030</title>
+  <meta name="description" content="Undangan pernikahan adat Jawa Budi & Ani, Rabu 25 Desember 2030 di Karangduwet, Trimulyo, Jetis, Bantul. Demo portofolio dengan data fiktif." />
+  <meta property="og:title" content="Budi & Ani — 25.12.2030" />
+  <meta property="og:description" content="Kanthi dherek bingah, ngaturi rawuh ing pawiwahan Budi & Ani. Karangduwet, Bantul." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+  <!-- ===== Cover ===== -->
+  <div class="cover" id="cover" role="dialog" aria-modal="true" aria-label="Sampul undangan">
+    <div class="cover-bg" aria-hidden="true"></div>
+    <div class="cover-inner">
+      <p class="cover-eyebrow">Undangan Pawiwahan</p>
+      <h1 class="cover-names">Budi <span>&amp;</span> Ani</h1>
+      <p class="cover-date">Rabu, 25 Desember 2030</p>
+      <p class="cover-venue">Karangduwet, Trimulyo, Jetis, Bantul</p>
+      <div class="cover-guest">
+        <p>Ingkang kinurmatan</p>
+        <strong id="guestNameCover">Bapak/Ibu/Saudara/i</strong>
+      </div>
+      <button class="btn btn-gold" id="openInvitation" type="button">Buka Undangan</button>
+      <p class="cover-note">* Musik gamelan akan diputar setelah undangan dibuka</p>
+    </div>
+  </div>
+
+  <!-- Tombol musik -->
+  <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Nyalakan atau matikan musik" hidden>
+    <span aria-hidden="true">♫</span>
+  </button>
+
+  <main id="main">
+    <!-- ===== Pambuka ===== -->
+    <section class="section section-cream reveal">
+      <div class="wrap narrow">
+        <svg class="ornament" viewBox="0 0 120 24" aria-hidden="true"><path d="M2 12h34M84 12h34" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M60 3c5 6 5 12 0 18-5-6-5-12 0-18Z" fill="currentColor"/><circle cx="48" cy="12" r="2" fill="currentColor"/><circle cx="72" cy="12" r="2" fill="currentColor"/></svg>
+        <p class="salam">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+        <h2>Sugeng Rawuh</h2>
+        <p>
+          Kanthi dherek bingah saha ngucapaken syukur dhumateng Gusti Ingkang Maha Kuwaos,
+          kula ngaturi rawuh Bapak/Ibu/Saudara/i ing pawiwahan putra-putri kula:
+        </p>
+        <p class="guest-line">Katur <strong id="guestNameBody">Bapak/Ibu/Saudara/i</strong>, ingkang kinurmatan.</p>
+      </div>
+    </section>
+
+    <!-- ===== Temanten ===== -->
+    <section class="section section-green reveal">
+      <div class="wrap">
+        <h2 class="section-title light">Temanten</h2>
+        <p class="section-sub light">Mempelai berdua yang berbahagia</p>
+
+        <figure class="couple-frame">
+          <img src="assets/couple-hero.svg" alt="Ilustrasi Budi dan Ani mengenakan busana pengantin adat Jawa hijau dan emas" width="960" height="1200" />
+          <figcaption>Demo portofolio — ilustrasi hasil generate</figcaption>
+        </figure>
+
+        <div class="couple-grid">
+          <article class="person">
+            <h3>Budi Santoso, S.Pd.</h3>
+            <p class="role">Putra saking</p>
+            <p>Bapak R. Bambang Sutrisno<br />&amp;<br />Ibu Hj. Siti Rahayu</p>
+          </article>
+          <div class="ampersand" aria-hidden="true">&amp;</div>
+          <article class="person">
+            <h3>Ani Rahmawati, S.KM.</h3>
+            <p class="role">Putri saking</p>
+            <p>Bapak H. Slamet Riyadi<br />&amp;<br />Ibu Hj. Sri Wahyuningsih</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Countdown ===== -->
+    <section class="section section-cream reveal">
+      <div class="wrap narrow">
+        <h2 class="section-title">Ngenteni Dina Bahagia</h2>
+        <p class="section-sub">Menghitung hari menuju pawiwahan</p>
+        <div class="countdown" role="timer" aria-label="Hitung mundur menuju hari pernikahan">
+          <div><strong id="cdDays">0</strong><span>Dina</span></div>
+          <div><strong id="cdHours">0</strong><span>Jam</span></div>
+          <div><strong id="cdMinutes">0</strong><span>Menit</span></div>
+          <div><strong id="cdSeconds">0</strong><span>Detik</span></div>
+        </div>
+        <p class="center">
+          <a class="btn btn-green" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pawiwahan%20Budi%20%26%20Ani&amp;dates=20301225T010000Z/20301225T070000Z&amp;details=Undangan%20pernikahan%20adat%20Jawa%20Budi%20%26%20Ani%20(Demo%20portofolio)&amp;location=Karangduwet%2C%20Trimulyo%2C%20Jetis%2C%20Bantul%2C%20DI%20Yogyakarta%2055781" target="_blank" rel="noopener">Simpen ing Kalender</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Wektu lan Panggonan ===== -->
+    <section class="section section-cream alt reveal">
+      <div class="wrap">
+        <h2 class="section-title">Wektu lan Panggonan</h2>
+        <p class="section-sub">Waktu dan tempat pelaksanaan</p>
+        <div class="event-grid">
+          <article class="event-card">
+            <p class="event-eyebrow">Akad Nikah</p>
+            <p class="event-time">08.00 – 10.00 WIB</p>
+            <p>Rabu, 25 Desember 2030</p>
+            <p class="event-place">Kediaman Mempelai Wanita<br />Karangduwet, Trimulyo, Kec. Jetis,<br />Kab. Bantul, DI Yogyakarta 55781</p>
+          </article>
+          <article class="event-card featured">
+            <p class="event-eyebrow">Resepsi / Temu Manten</p>
+            <p class="event-time">11.00 – 14.00 WIB</p>
+            <p>Rabu, 25 Desember 2030</p>
+            <p class="event-place">Kediaman Mempelai Wanita<br />Karangduwet, Trimulyo, Kec. Jetis,<br />Kab. Bantul, DI Yogyakarta 55781</p>
+          </article>
+        </div>
+        <p class="center">
+          <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=Karangduwet%2C%20Trimulyo%2C%20Jetis%2C%20Bantul%2C%20DI%20Yogyakarta%2055781" target="_blank" rel="noopener">Buka Google Maps</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Love Story ===== -->
+    <section class="section section-green reveal">
+      <div class="wrap narrow">
+        <h2 class="section-title light">Lelampahan Katresnan</h2>
+        <p class="section-sub light">Kisah kasih dua insan</p>
+        <ol class="timeline">
+          <li>
+            <span class="dot" aria-hidden="true"></span>
+            <p class="year">2019</p>
+            <h3>Pawawuhan Pertama</h3>
+            <p>Budi dan Ani bertemu di sebuah kegiatan kampus di Yogyakarta. Berawal dari tugas kelompok, percakapan mereka berlanjut hingga menjadi teman yang saling mendukung.</p>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true"></span>
+            <p class="year">2022</p>
+            <h3>Langkah Serius</h3>
+            <p>Setelah lulus, keduanya memutuskan untuk serius menjalin hubungan. Restu dan doa dari kedua keluarga menjadi penguat langkah mereka.</p>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true"></span>
+            <p class="year">2029</p>
+            <h3>Lamaran</h3>
+            <p>Di hadapan keluarga besar, Budi menyampaikan niat baiknya untuk meminang Ani. Momen hangat itu menjadi janji untuk melangkah menuju pelaminan.</p>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true"></span>
+            <p class="year">2030</p>
+            <h3>Dina Bahagia</h3>
+            <p>Puncak dari perjalanan cinta mereka: pawiwahan di Karangduwet, Bantul, disaksikan keluarga dan sahabat tercinta.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Galeri ===== -->
+    <section class="section section-cream reveal">
+      <div class="wrap">
+        <h2 class="section-title">Galeri Temanten</h2>
+        <p class="section-sub">Klik foto untuk memperbesar</p>
+        <div class="gallery">
+          <button class="gallery-item" type="button" data-full="assets/gallery-photo-1.svg" aria-label="Perbesar ilustrasi 1: dekorasi pelaminan">
+            <img src="assets/gallery-photo-1.svg" alt="Dekorasi pelaminan pengantin adat Jawa di pendopo" loading="lazy" width="1200" height="900" />
+          </button>
+          <button class="gallery-item" type="button" data-full="assets/gallery-photo-2.svg" aria-label="Perbesar ilustrasi 2: tukar cincin">
+            <img src="assets/gallery-photo-2.svg" alt="Tangan mempelai saat tukar cincin di atas kain songket" loading="lazy" width="1200" height="900" />
+          </button>
+          <button class="gallery-item" type="button" data-full="assets/gallery-photo-3.svg" aria-label="Perbesar ilustrasi 3: mempelai di acara resepsi">
+            <img src="assets/gallery-photo-3.svg" alt="Budi dan Ani berjalan di area resepsi pendopo saat senja" loading="lazy" width="1200" height="900" />
+          </button>
+        </div>
+        <p class="demo-note">Seluruh ilustrasi pada undangan demo ini dibuat secara digital (SVG).</p>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Ilustrasi galeri diperbesar">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Tutup foto">×</button>
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+
+    <!-- ===== Amplop Digital ===== -->
+    <section class="section section-green reveal">
+      <div class="wrap">
+        <h2 class="section-title light">Amplop Digital</h2>
+        <p class="section-sub light">Doa restu adalah hadiah terindah. Bagi yang berkenan memberikan tanda kasih, berikut media yang tersedia:</p>
+        <div class="gift-grid">
+          <article class="gift-card">
+            <p class="gift-bank">Bank BCA <span class="demo-tag">DEMO</span></p>
+            <p class="gift-number">2880 2501 2030</p>
+            <p class="gift-name">a.n. Budi Santoso</p>
+            <button class="btn btn-gold btn-small" type="button" data-copy="288025012030">Salin Nomor</button>
+          </article>
+          <article class="gift-card">
+            <p class="gift-bank">Bank Mandiri <span class="demo-tag">DEMO</span></p>
+            <p class="gift-number">1370 0125 2030</p>
+            <p class="gift-name">a.n. Ani Rahmawati</p>
+            <button class="btn btn-gold btn-small" type="button" data-copy="137001252030">Salin Nomor</button>
+          </article>
+          <article class="gift-card">
+            <p class="gift-bank">DANA <span class="demo-tag">DEMO</span></p>
+            <p class="gift-number">0812 2501 2030</p>
+            <p class="gift-name">a.n. Budi &amp; Ani</p>
+            <button class="btn btn-gold btn-small" type="button" data-copy="081225012030">Salin Nomor</button>
+          </article>
+        </div>
+        <p class="demo-note light">Nomor di atas fiktif, hanya untuk keperluan demo portofolio.</p>
+      </div>
+    </section>
+
+    <!-- ===== Ucapan lan RSVP ===== -->
+    <section class="section section-cream reveal">
+      <div class="wrap narrow">
+        <h2 class="section-title">Ucapan lan RSVP</h2>
+        <p class="section-sub">Konfirmasi kehadiran dan kirimkan doa terbaik Anda</p>
+        <form class="rsvp-form" id="rsvpForm">
+          <label>
+            Nama Anda
+            <input id="rsvpName" name="name" type="text" required maxlength="60" placeholder="Nama tamu" autocomplete="name" />
+          </label>
+          <label>
+            Konfirmasi kehadiran
+            <select id="rsvpAttend" name="attend">
+              <option value="Hadir">Hadir, insyaAllah</option>
+              <option value="Belum pasti">Belum pasti</option>
+              <option value="Berhalangan">Berhalangan</option>
+            </select>
+          </label>
+          <label>
+            Ucapan dan doa
+            <textarea id="rsvpMessage" name="message" rows="3" required maxlength="300" placeholder="Tuliskan ucapan untuk kedua mempelai…"></textarea>
+          </label>
+          <button class="btn btn-green" type="submit">Kirim Ucapan</button>
+          <p class="form-note">Demo portofolio: ucapan tersimpan hanya di browser Anda.</p>
+        </form>
+
+        <ul class="wish-list" id="wishList" aria-live="polite"></ul>
+      </div>
+    </section>
+
+    <!-- ===== Panutup ===== -->
+    <section class="section section-green closing reveal">
+      <div class="wrap narrow">
+        <svg class="ornament gold" viewBox="0 0 120 24" aria-hidden="true"><path d="M2 12h34M84 12h34" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M60 3c5 6 5 12 0 18-5-6-5-12 0-18Z" fill="currentColor"/><circle cx="48" cy="12" r="2" fill="currentColor"/><circle cx="72" cy="12" r="2" fill="currentColor"/></svg>
+        <h2>Matur Nuwun</h2>
+        <p>
+          Merupakan suatu kehormatan dan kebahagiaan bagi kami sekeluarga apabila
+          Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu kepada kedua mempelai.
+        </p>
+        <p class="closing-sign">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+        <p class="closing-names">Budi &amp; Ani</p>
+        <p class="closing-family">beserta keluarga besar Karangduwet, Bantul</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Undangan online demo portofolio — Budi &amp; Ani beserta seluruh nama, tanggal, ilustrasi, dan nomor di dalamnya bersifat fiktif.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
